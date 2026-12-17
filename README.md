@@ -136,38 +136,6 @@ flowchart LR
 
 <br />
 
-## 🚀 Featured Work
-
-<!-- Vaal-App and MediShot-Version-1 have no description on GitHub yet.
-     Add one in each repo's "About" box and these cards will pick it up. -->
-
-<div align="center">
-
-<a href="https://github.com/Kourosh-Hajivand/Vaal-App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=Vaal-App&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="Vaal-App" /></a>
-<a href="https://github.com/Kourosh-Hajivand/MediShot-Version-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=MediShot-Version-1&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="MediShot" /></a>
-
-<a href="https://github.com/Kourosh-Hajivand/Animanted-Robot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=Animanted-Robot&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="Animated Robot" /></a>
-<a href="https://github.com/Kourosh-Hajivand/ScrollAnimation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=ScrollAnimation&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="Scroll Animation" /></a>
-
-<a href="https://github.com/Kourosh-Hajivand/Simulator_Solar_System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=Simulator_Solar_System&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="Solar System Simulator" /></a>
-<a href="https://github.com/Kourosh-Hajivand/kourosh-h.ir"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kourosh-Hajivand&repo=kourosh-h.ir&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED" width="48%" alt="kourosh-h.ir" /></a>
-
-</div>
-
-<!-- When you have real screenshots, drop them in ./assets and uncomment:
-
-<div align="center">
-  <img src="./assets/app-01.png" width="220" alt="App screen 1" />
-  &nbsp;&nbsp;
-  <img src="./assets/app-02.png" width="220" alt="App screen 2" />
-  &nbsp;&nbsp;
-  <img src="./assets/app-03.png" width="220" alt="App screen 3" />
-</div>
-
--->
-
-<br />
-
 ## 📊 GitHub
 
 <div align="center">

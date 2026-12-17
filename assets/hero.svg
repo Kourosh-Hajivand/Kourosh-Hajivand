@@ -63,7 +63,7 @@
   </g>
   <rect x=".5" y=".5" width="1199" height="419" rx="27.5" fill="none" stroke="#FFFFFF" stroke-opacity=".1"/>
 
-  <g class="rise d1">
+  <g>
     <rect x="482" y="62" width="236" height="34" rx="17" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".14"/>
     <circle class="dot" cx="504" cy="79" r="4" fill="#34D399"/>
     <text class="mono" x="608" y="84" text-anchor="middle" font-size="13" letter-spacing="1.5" fill="#CBD5E1">FULL-STACK ENGINEER</text>

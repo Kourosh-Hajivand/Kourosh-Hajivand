@@ -37,10 +37,8 @@
     @keyframes drift1 { to { transform: translate(140px, 70px) scale(1.15); } }
     @keyframes drift2 { to { transform: translate(-160px, -60px) scale(1.1); } }
     @keyframes drift3 { to { transform: translate(90px, -110px) scale(1.25); } }
-    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
-    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .75s; } .d4 { animation-delay: .95s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     .tag { opacity: 0; animation: cycle 14s linear infinite; }
+    .t1 { opacity: 1; }
     .t2 { animation-delay: 3.5s; } .t3 { animation-delay: 7s; } .t4 { animation-delay: 10.5s; }
     @keyframes cycle {
       0% { opacity: 0; transform: translateY(10px); }
@@ -71,18 +69,18 @@
     <text class="mono" x="608" y="84" text-anchor="middle" font-size="13" letter-spacing="1.5" fill="#CBD5E1">FULL-STACK ENGINEER</text>
   </g>
 
-  <text class="sans rise d2" x="600" y="190" text-anchor="middle" font-size="84" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Kourosh Hajivand</text>
+  <text class="sans" x="600" y="190" text-anchor="middle" font-size="84" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Kourosh Hajivand</text>
 
   <rect class="sweep" x="380" y="218" width="440" height="2" rx="1" fill="url(#line)"/>
 
   <g class="mono" font-size="21" fill="#A5F3FC" text-anchor="middle">
-    <text class="tag" x="600" y="268">I ship products end to end.</text>
+    <text class="tag t1" x="600" y="268">I ship products end to end.</text>
     <text class="tag t2" x="600" y="268">Mobile apps with React Native + Expo.</text>
     <text class="tag t3" x="600" y="268">Web with Next.js, React and Three.js.</text>
     <text class="tag t4" x="600" y="268">APIs and services that keep them fast.</text>
   </g>
 
-  <g class="sans rise d3" font-size="15" font-weight="600" fill="#E2E8F0">
+  <g class="sans" font-size="15" font-weight="600" fill="#E2E8F0">
     <rect x="336" y="316" width="116" height="38" rx="19" fill="#0B1020" fill-opacity=".55" stroke="#22D3EE" stroke-opacity=".7"/>
     <circle cx="358" cy="335" r="4" fill="#22D3EE"/>
     <text x="372" y="340">Mobile</text>

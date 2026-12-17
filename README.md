@@ -177,7 +177,7 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=Kourosh-Hajivand&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE" height="170" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kourosh-Hajivand&bg_color=0B1020&color=22D3EE&line=7C3AED&point=F472B6&area=true&area_color=7C3AED&hide_border=true" width="97%" alt="Contribution graph" />
+<img src="./contributions.svg" width="97%" alt="Contribution snake" />
 
 </div>
 

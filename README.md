@@ -99,10 +99,8 @@ app *feel* right. Today I own features **from the database to the last animation
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kourosh-Hajivand&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED&rank_icon=github" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kourosh-Hajivand&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&langs_count=6" height="170" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Kourosh-Hajivand&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE" height="170" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Kourosh-Hajivand&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE" height="160" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kourosh-Hajivand&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&langs_count=6" height="160" alt="Top languages" />
 
 <img src="./contributions.svg" width="97%" alt="Contribution snake" />
 

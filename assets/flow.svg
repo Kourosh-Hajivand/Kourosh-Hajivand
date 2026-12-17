@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="One product, every layer: client, API, data, delivery">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .card { animation: glow 6s ease-in-out infinite; }
+    .c2 { animation-delay: 1.5s; } .c3 { animation-delay: 3s; } .c4 { animation-delay: 4.5s; }
+    @keyframes glow { 0%, 60%, 100% { stroke-opacity: .35; } 20% { stroke-opacity: 1; } }
+    .wire { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20; } }
+  </style>
+
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path class="wire" d="M265 125H335" stroke="#22D3EE"/>
+    <path class="wire" d="M565 125H635" stroke="#A78BFA"/>
+    <path class="wire" d="M865 125H935" stroke="#F472B6"/>
+  </g>
+  <circle r="5" fill="#22D3EE"><animateMotion dur="1.8s" repeatCount="indefinite" path="M265 125H335"/></circle>
+  <circle r="5" fill="#A78BFA"><animateMotion dur="1.8s" begin=".6s" repeatCount="indefinite" path="M565 125H635"/></circle>
+  <circle r="5" fill="#F472B6"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite" path="M865 125H935"/></circle>
+
+  <g>
+    <rect class="card" x="35" y="45" width="230" height="160" rx="18" fill="#0B1020" stroke="#22D3EE" stroke-width="1.5"/>
+    <rect x="59" y="69" width="34" height="4" rx="2" fill="#22D3EE"/>
+    <text class="mono" x="59" y="103" font-size="12" letter-spacing="1.5" fill="#22D3EE">01 / CLIENT</text>
+    <text class="sans" x="59" y="140" font-size="24" font-weight="700" fill="#F8FAFC">Mobile + Web</text>
+    <text class="sans" x="59" y="170" font-size="14" fill="#94A3B8">React Native · Next.js</text>
+  </g>
+
+  <g>
+    <rect class="card c2" x="335" y="45" width="230" height="160" rx="18" fill="#0B1020" stroke="#A78BFA" stroke-width="1.5"/>
+    <rect x="359" y="69" width="34" height="4" rx="2" fill="#A78BFA"/>
+    <text class="mono" x="359" y="103" font-size="12" letter-spacing="1.5" fill="#A78BFA">02 / API</text>
+    <text class="sans" x="359" y="140" font-size="24" font-weight="700" fill="#F8FAFC">Typed APIs</text>
+    <text class="sans" x="359" y="170" font-size="14" fill="#94A3B8">REST · Auth · Validation</text>
+  </g>
+
+  <g>
+    <rect class="card c3" x="635" y="45" width="230" height="160" rx="18" fill="#0B1020" stroke="#F472B6" stroke-width="1.5"/>
+    <rect x="659" y="69" width="34" height="4" rx="2" fill="#F472B6"/>
+    <text class="mono" x="659" y="103" font-size="12" letter-spacing="1.5" fill="#F472B6">03 / DATA</text>
+    <text class="sans" x="659" y="140" font-size="24" font-weight="700" fill="#F8FAFC">Data layer</text>
+    <text class="sans" x="659" y="170" font-size="14" fill="#94A3B8">Database · Cache</text>
+  </g>
+
+  <g>
+    <rect class="card c4" x="935" y="45" width="230" height="160" rx="18" fill="#0B1020" stroke="#34D399" stroke-width="1.5"/>
+    <rect x="959" y="69" width="34" height="4" rx="2" fill="#34D399"/>
+    <text class="mono" x="959" y="103" font-size="12" letter-spacing="1.5" fill="#34D399">04 / SHIP</text>
+    <text class="sans" x="959" y="140" font-size="24" font-weight="700" fill="#F8FAFC">Delivery</text>
+    <text class="sans" x="959" y="170" font-size="14" fill="#94A3B8">CI/CD · Stores · OTA</text>
+  </g>
+</svg>

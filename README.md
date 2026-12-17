@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:4C1D95,100:22D3EE&text=Kourosh%20Hajivand&fontColor=FFFFFF&fontSize=54&fontAlignY=36&desc=Full-Stack%20Engineer%20%C2%B7%20Mobile%20%C2%B7%20Web%20%C2%B7%20Backend&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kourosh Hajivand" />
-
-<a href="https://www.kourosh-h.ir">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=I+ship+products+end+to+end.;Mobile+apps+with+React+Native+%2B+Expo.;Web+with+React%2C+Next.js+and+Three.js.;APIs+and+services+that+keep+them+fast.;Pixel-perfect+on+the+front%2C+solid+on+the+back." alt="What I do" />
-</a>
+<a href="https://www.kourosh-h.ir"><img src="./assets/hero.svg" width="100%" alt="Kourosh Hajivand, full-stack engineer: mobile, web, backend" /></a>
 
 <br />
 
@@ -32,46 +28,9 @@ app *feel* right. Today I own features **from the database to the last animation
 
 ## 🧬 One product, every layer
 
-```mermaid
-flowchart LR
-    subgraph CLIENT["📱 🌐  Client"]
-        direction TB
-        RN["React Native · Expo"]
-        WEB["Next.js · React"]
-        DS["Design System · Motion"]
-    end
-
-    subgraph API["⚙️  API"]
-        direction TB
-        GW["REST · Auth · Validation"]
-        BL["Business Logic"]
-    end
-
-    subgraph DATA["🗄️  Data"]
-        direction TB
-        DB[("Database")]
-        CACHE[("Cache")]
-    end
-
-    subgraph SHIP["🚀  Ship"]
-        direction TB
-        CI["CI/CD"]
-        OTA["Store · OTA Updates"]
-    end
-
-    CLIENT ==> API ==> DATA
-    API -.-> SHIP
-    CLIENT -.-> SHIP
-
-    classDef client fill:#0B1020,stroke:#22D3EE,stroke-width:2px,color:#E2E8F0
-    classDef api fill:#0B1020,stroke:#7C3AED,stroke-width:2px,color:#E2E8F0
-    classDef data fill:#0B1020,stroke:#F472B6,stroke-width:2px,color:#E2E8F0
-    classDef ship fill:#0B1020,stroke:#34D399,stroke-width:2px,color:#E2E8F0
-    class RN,WEB,DS client
-    class GW,BL api
-    class DB,CACHE data
-    class CI,OTA ship
-```
+<div align="center">
+  <img src="./assets/flow.svg" width="100%" alt="Client, API, data and delivery: one product, every layer" />
+</div>
 
 <br />
 
@@ -156,7 +115,5 @@ flowchart LR
 ### Pixel-perfect on the front. Rock-solid on the back.
 
 <a href="https://www.kourosh-h.ir"><img src="https://img.shields.io/badge/Let's_build_something-kourosh--h.ir-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Get in touch" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22D3EE,55:4C1D95,100:0B1020&section=footer" width="100%" alt="" />
 
 </div>
